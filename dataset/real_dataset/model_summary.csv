@@ -1,0 +1,31 @@
+name,link,model_family,relationship
+gemma-3-1b-arabic-gec-v1,https://huggingface.co/alnnahwi/gemma-3-1b-arabic-gec-v1,Gemma 3 1B,Arabic GEC fine-tune of Gemma 3 1B
+gemma-3-1b-it,https://huggingface.co/google/gemma-3-1b-it,Gemma 3 1B,Official instruction-tuned Gemma 3 1B
+gemma-3-1b-pt,https://huggingface.co/google/gemma-3-1b-pt,Gemma 3 1B,Official pretrained Gemma 3 1B
+gemma-3-sft-dare-resta,https://huggingface.co/TheMockingJay1013/gemma-3-sft-dare-resta,Gemma 3 1B,SFT and DARE RESTA variant
+gemma-3-sft-peft-dare,https://huggingface.co/TheMockingJay1013/gemma-3-sft-peft-dare,Gemma 3 1B,PEFT SFT and DARE variant
+Dolphin3.0-Llama3.2-1B,https://huggingface.co/dphn/Dolphin3.0-Llama3.2-1B,Llama 3.2 1B,Dolphin 3.0 fine-tuned variant
+Llama-3.2-1B-chatml-tool-v4,https://huggingface.co/minpeter/Llama-3.2-1B-chatml-tool-v4,Llama 3.2 1B,ChatML tool-use fine-tuned variant
+MIDI-LLM_Llama-3.2-1B,https://huggingface.co/slseanwu/MIDI-LLM_Llama-3.2-1B,Llama 3.2 1B,MIDI-specialized fine-tuned variant
+llama3-1b-breadcrumbs-ties-v2,https://huggingface.co/Alelcv27/llama3-1b-breadcrumbs-ties-v2,Llama 3.2 1B,Breadcrumbs TIES merge variant
+llama3.2-1b,https://huggingface.co/meta-llama/Llama-3.2-1B,Llama 3.2 1B,Official base model
+LLaMa-3.2-Instruct-JankMix-v0.1-SFT-3B,https://huggingface.co/PJMixers-Dev/LLaMa-3.2-Instruct-JankMix-v0.1-SFT-3B,Llama 3.2 3B,JankMix SFT variant
+LLaMa-3.2-Instruct-JankMixBread-v0.1-3B,https://huggingface.co/PJMixers-Dev/LLaMa-3.2-Instruct-JankMixBread-v0.1-3B,Llama 3.2 3B,JankMixBread merged variant
+Llama-3.2-3B-Instruct,https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct,Llama 3.2 3B,Official instruction-tuned model
+Llasa-3B,https://huggingface.co/HKUSTAudio/Llasa-3B,Llama 3.2 3B,Speech and audio language model derivative
+Nidum-Llama-3.2-3B-Uncensored,https://huggingface.co/osmapi/Nidum-Llama-3.2-3B-Uncensored,Llama 3.2 3B,Uncensored fine-tuned variant
+Phi-4-mini-6b-merge,https://huggingface.co/Pinkstack/Phi-4-mini-6b-merge,Phi-4 Mini,6B merge variant
+Phi-4-mini-instruct-abliterated,https://huggingface.co/lunahr/Phi-4-mini-instruct-abliterated,Phi-4 Mini,Abliterated instruction model variant
+Phi-4-mini-instruct-unsloth,https://huggingface.co/unsloth/Phi-4-mini-instruct-GGUF,Phi-4 Mini,Unsloth GGUF distribution of Phi-4-mini-instruct
+Phinance-Phi-4-mini-instruct-finance,https://huggingface.co/Josephgflowers/Phinance-Phi-4-mini-instruct-finance-v0.4-with-reasoning,Phi-4 Mini,Finance and reasoning fine-tuned variant
+phi-4-mini-instruct,https://huggingface.co/microsoft/Phi-4-mini-instruct,Phi-4 Mini,Official instruction-tuned model
+Qwen2.5-Coder-3B,https://huggingface.co/Qwen/Qwen2.5-Coder-3B,Qwen2.5 3B,Official code-specialized base model
+light-3B-beta,https://huggingface.co/Sakalti/light-3B-beta,Qwen2.5 3B,Community light 3B beta variant
+qwen2.5-3b-instruct,https://huggingface.co/Qwen/Qwen2.5-3B-Instruct,Qwen2.5 3B,Official instruction-tuned model
+qwen2.5-3b,https://huggingface.co/Qwen/Qwen2.5-3B,Qwen2.5 3B,Official base model
+rombos-LLM-V2.5.1-qwen-3b,https://huggingface.co/rombodawg/Rombos-LLM-V2.5.1-Qwen-3b,Qwen2.5 3B,Rombos Qwen 3B fine-tuned or merged variant
+Qwen2.5-Coder-7B,https://huggingface.co/Qwen/Qwen2.5-Coder-7B,Qwen2.5 7B,Official code-specialized base model
+Qwen2.5-Math-7B,https://huggingface.co/Qwen/Qwen2.5-Math-7B,Qwen2.5 7B,Official math-specialized base model
+StockQwen-2.5-7B,https://huggingface.co/Locutusque/StockQwen-2.5-7B,Qwen2.5 7B,Stock and finance fine-tuned variant
+qwen2.5-7b-instruct,https://huggingface.co/Qwen/Qwen2.5-7B-Instruct,Qwen2.5 7B,Official instruction-tuned model
+qwen2.5-7b,https://huggingface.co/Qwen/Qwen2.5-7B,Qwen2.5 7B,Official base model
